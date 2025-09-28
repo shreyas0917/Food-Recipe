@@ -1,0 +1,48 @@
+{
+  "name": "food-recipe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A modern React application for sharing and discovering delicious recipes",
+  "keywords": ["react", "recipes", "food", "supabase", "cooking", "web-app"],
+  "author": "Your Name <your.email@example.com>",
+  "homepage": "https://github.com/yourusername/food-recipe-app#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/food-recipe-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/food-recipe-app/issues"
+  },
+  "scripts": {
+    "dev": "react-scripts start",
+    "build": "react-scripts build",
+    "start": "react-scripts start",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "analyze": "npm run build && npx serve -s build",
+    "preview": "npm run build && npx serve -s build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.1",
+    "react-scripts": "5.0.1",
+    "slugify": "^1.6.6",
+    "xss": "^1.0.15"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
